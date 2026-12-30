@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GCG",
+    "SSS"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "C": {
+      "item": "heavenlypath:beast_core"
+    },
+    "S": {
+      "item": "heavenlypath:spirit_stone"
+    }
+  },
+  "result": {
+    "item": "heavenlypath:guardian_bell",
+    "count": 1
+  }
+}

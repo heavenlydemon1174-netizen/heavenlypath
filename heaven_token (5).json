@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "SPS",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "S": {
+      "item": "heavenlypath:spirit_stone"
+    },
+    "P": {
+      "item": "heavenlypath:breakthrough_pill"
+    }
+  },
+  "result": {
+    "item": "heavenlypath:heaven_token",
+    "count": 1
+  }
+}

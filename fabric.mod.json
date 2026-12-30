@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "heavenlypath",
+  "version": "${version}",
+  "name": "Heavenly Path: Rise of the Immortal",
+  "description": "Kultivasi Qi, breakthrough, pil, dan Heavenly Tribulation.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.heavenlypath.HeavenlyPath"],
+    "client": ["com.heavenlypath.client.HeavenlyPathClient"]
+  },
+  "mixins": ["heavenlypath.mixins.json"],
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "java": ">=17", "fabric-api": "*" }
+}
